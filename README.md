@@ -1,11 +1,16 @@
-# blender-cubekit
+# Voxel CubeKit
 
-**Pixel-style cube models for games, built in Blender by script.** One cube size for everything, every
-number named, no lights, pick any single cube, stop-motion animation, straight into the game.
+**Pixel-style voxel models for games, built in Blender by script, in mixed cube sizes.** Big cubes on the
+flat parts, small ones on the curves, every number named, no lights, pick any single cube, stop-motion
+animation, straight into the game. (The repository keeps its old name, `blender-cubekit`.)
 
 ![the example mug](examples/mug/renders/three_quarter.png)
 
 ## What it is
+
+Voxel CubeKit makes **voxel** models (3D pixels), but not in one size: the Forge (`forge.py`) mixes a main cube,
+half cubes and quarter cubes on one grid, and the games built with it fill flat stretches with even bigger cubes.
+Mixed sizes are what make a cube model sit inside an old game's world instead of looking like a separate toy.
 
 A way of making game models out of little cubes, like pixel art with depth, that came out of making
 VR weapons, hands and props for an old-school shooter. Close up every edge is a step; from arm's
